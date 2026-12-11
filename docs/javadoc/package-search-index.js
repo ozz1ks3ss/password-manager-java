@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.spbgut.passwordmanager"},{"l":"ru.spbgut.passwordmanager.crypto"},{"l":"ru.spbgut.passwordmanager.model"},{"l":"ru.spbgut.passwordmanager.service"},{"l":"ru.spbgut.passwordmanager.storage"},{"l":"ru.spbgut.passwordmanager.ui"}];updateSearchResults();

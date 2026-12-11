@@ -1,0 +1,6 @@
+ru.spbgut.passwordmanager
+ru.spbgut.passwordmanager.crypto
+ru.spbgut.passwordmanager.model
+ru.spbgut.passwordmanager.service
+ru.spbgut.passwordmanager.storage
+ru.spbgut.passwordmanager.ui
